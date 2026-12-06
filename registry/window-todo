@@ -1,7 +1,7 @@
 {
   "name": "window-todo",
   "dist-tags": {
-    "latest": "0.11.2"
+    "latest": "0.11.3"
   },
   "versions": {
     "0.8.0": {
@@ -50,6 +50,14 @@
       "dist": {
         "tarball": "https://github.com/mrtaler/window-todo/releases/download/v0.11.2/window-todo-0.11.2.tgz",
         "integrity": "sha512-nPlr+E6UIFlWV8Fff+XHlC2XtvEyQ1FmzDEB8ghPF48o4OKF3TgYc9bJ7BzUyP12K3MbQOHrpNZaFtb0MQQEIg=="
+      }
+    },
+    "0.11.3": {
+      "name": "window-todo",
+      "version": "0.11.3",
+      "dist": {
+        "tarball": "https://github.com/mrtaler/window-todo/releases/download/v0.11.3/window-todo-0.11.3.tgz",
+        "integrity": "sha512-knd2vWH8TgEmA1z9MPY2KImcqSRv7O0epv8jghgh30EcfVQy4wKeuWGj0LQ59GsD5qdSG8v3DqBil5VtUg/GcQ=="
       }
     }
   }
