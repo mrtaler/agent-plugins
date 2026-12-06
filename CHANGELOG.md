@@ -1,3 +1,9 @@
+## [1.13.0](https://github.com/mrtaler/agent-plugins/compare/v1.12.0...v1.13.0) (2026-12-06)
+
+### Features
+
+* window-todo 0.11.3 ([e0d5496](https://github.com/mrtaler/agent-plugins/commit/e0d5496c077e0c339234eb047a83ca5273d4de86))
+
 ## [1.12.0](https://github.com/mrtaler/agent-plugins/compare/v1.11.0...v1.12.0) (2026-11-13)
 
 ### Features
